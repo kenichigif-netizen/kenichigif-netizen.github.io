@@ -1370,8 +1370,5 @@ body {
   background: #eaf3fb;
 }
 
-
-/* v30: dedicated photo server */
-.photo-note {
-  line-height: 1.55;
-}
+/* Photo Manager import */
+.pm-import-section{margin:10px 0;padding:10px;border:1px solid #d3e1e9;border-radius:12px;background:#f5f9fc}.pm-import-section .full-button{margin-top:7px;font-size:14px}.pm-import-section p{font-size:13px;color:#455a64;margin:8px 0}.pm-open{display:block;text-align:center;background:#1976d2;color:white;text-decoration:none;font-weight:700;border-radius:10px;padding:12px;margin:8px 0}.pm-import-section .message:empty{display:none}
